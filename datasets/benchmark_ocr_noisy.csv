@@ -1,0 +1,33 @@
+doc_id,scenario,sku,description,qty,unit_price,extracted_total
+INV-2026-101,borderless_invoice,004819,Thermal Shipping Labels 4x6 (Roll of 500),12,$14.50,$174.00
+INV-2026-101,borderless_invoice,009210,Corrugated Kraft Cartons 18x12x12,25,$3.20,$80.00
+INV-2026-101,borderless_invoice,011504,USB-C Handheld Barcode Scanner Cradle,2,$89.00,$173.00
+INV-2026-101,borderless_invoice,014008,Heavy-Duty Packing Tape 2in Clear (Case),6,$28.75,$172.50
+INV-2026-101,borderless_invoice,019920,Pallet Stretch Wrap 80 Gauge 18in,4,$42.00,$168.00
+REC-2026-204,thermal_receipt,000731,Specialty Espresso Roast Beans 1kg,3,$24.90,$74.70
+REC-2026-204,thermal_receipt,000845,Oat Milk Barista Edition 1L Carton,12,$4.25,$51.00
+REC-2026-204,thermal_receipt,001102,Compostable 12oz Paper Cups (Sleeve 50),B,$6.50,$52.00
+REC-2026-204,thermal_receipt,001390,Bamboo Stir Sticks (Box of 1000),2,$11.40,$22.80
+REC-2026-204,thermal_receipt,001505,Thermal POS Receipt Paper 80mm (Pack 10),1,$19.95,$19.95
+doc_id,scenario,sku,description,qty,unit_price,extracted_total
+STMT-2026-309,multipage_statement,ACC-0010,Cloud Object Storage Usage - US East,1,"$312.40","$312.40"
+STMT-2026-309,multipage_statement,ACC-0014,Managed PostgreSQL Primary Instance,720,$0.45,$324.00
+STMT-2026-309,multipage_statement,ACC-0018,Outbound CDN Egress Transfer (TB),15,$18.00,$270.00
+STMT-2026-309,multipage_statement,ACC-0022,Automated Backup Snapshot Retention,1,$48.60,$43.60
+STMT-2026-309,multipage_statement,ACC-0029,Volume Commitment Credit Adjustment,1,($45.00),($45.00)
+EU-2026-412,european_vat_invoice,DE-00412,Industrial Sensor Module IP67 Rated,5,"€249,00","€1.245,00"
+EU-2026-412,european_vat_invoice,DE-00588,DIN Rail Power Supply 24V 10A,3,"€118,50","€355,50"
+EU-2026-412,european_vat_invoice,DE-00619,Shielded Control Cable 4-Core (Meter),40,"€2,85","€114,00"
+EU-2026-412,european_vat_invoice,DE-00704,Stainless Enclosure Mounting Bracket,10,"€9,40","€94,00"
+EU-2026-412,european_vat_invoice,DE-00891,Calibration Certificate Documentation,1,"€75,00","€75,00"
+doc_id,scenario,sku,description,qty,unit_price,extracted_total
+WH-2026-518,warehouse_packing,003105,Ergonomic Mesh Task Chair - Matte Black,6,"$215.00","$1,290.00"
+WH-2026-518,warehouse_packing,003218,Dual-Motor Standing Desk Frame 60in,4,"$340.00","$1,360.00"
+WH-2026-518,warehouse_packing,003490,Articulating Dual Monitor Arm VESA,8,"$64.50","$516.00"
+WH-2026-518,warehouse_packing,003712,Under-Desk Steel Cable Management Tray,8,"$29.00","$282.00"
+WH-2026-518,warehouse_packing,003995,Anti-Fatigue Standing Mat 24x36,4,"$38.25","$153.00"
+LAB-2026-622,lab_datasheet,CHM-0091,HPLC Grade Acetonitrile 4L Amber Bottle,4,$92.50,$370.00
+LAB-2026-622,lab_datasheet,CHM-0104,Borosilicate Volumetric Flask 250mL,10,$18.40,$184.00
+LAB-2026-622,lab_datasheet,CHM-0117,PTFE Syringe Filters 0.22um (Pack 100),3,$56.00,$168.00
+LAB-2026-622,lab_datasheet,CHM-0128,Nitrile Exam Gloves Powder-Free (Box),20,$11.25,$225.00
+LAB-2026-622,lab_datasheet,CHM-0142,Analytical Balance Calibration Weight,2,$145.00,$295.00
